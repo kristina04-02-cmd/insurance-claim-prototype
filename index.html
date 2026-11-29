@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f1f5f8">
+  <title>Оформление ДТП — интерактивный прототип</title>
+  <link rel="stylesheet" href="styles.css?v=booked-r11">
+  <link rel="stylesheet" href="euro.css?v=booked-r11">
+  <link rel="stylesheet" href="photo.css?v=booked-r11">
+  <script defer src="photo-model.js?v=booked-r11"></script>
+  <script defer src="photo-data.js?v=booked-r11"></script>
+  <link rel="stylesheet" href="statement.css?v=booked-r11">
+  <script defer src="statement-model.js?v=booked-r11"></script>
+  <script defer src="flow.js?v=booked-r11"></script>
+  <script defer src="euro-model.js?v=booked-r11"></script>
+  <script defer src="assets-map.js?v=booked-r11"></script>
+  <script defer src="photo-ui.js?v=booked-r11"></script>
+  <script defer src="statement-ui.js?v=booked-r11"></script>
+  <script defer src="euro-ui.js?v=booked-r11"></script>
+  <script defer src="app.js?v=booked-r11"></script>
+</head>
+<body>
+  <div class="app" id="app">
+    <div class="statusbar" aria-hidden="true"><img class="status-time" src="assets/status-time.svg" alt=""><span class="system-icons"><img class="status-cellular" src="assets/status-cellular.svg" alt=""><img class="status-wifi" src="assets/status-wifi.svg" alt=""><img class="status-battery" src="assets/status-battery.svg" alt=""></span></div>
+    <header id="header"></header>
+    <main id="content" tabindex="-1"></main>
+    <footer id="actions"></footer>
+    <div class="home-indicator" aria-hidden="true"></div>
+    <div id="overlay"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+  <noscript>Для работы прототипа включите JavaScript в браузере.</noscript>
+</body>
+</html>
