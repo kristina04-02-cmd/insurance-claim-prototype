@@ -99,3 +99,9 @@ footer{flex:none;padding:0 var(--gap);background:inherit;z-index:2}.actions-stac
 .online-grid>button{border:1px solid white;padding:12px 0 16px}
 .online-grid>button:last-child{padding:20px 0;gap:12px}
 [data-screen=home] header{padding-bottom:14px}.home-header-policy{height:34px}
+
+/* Вход / Главный — актуальный макет 885:13392. */
+.home-tile-content{display:flex;align-items:center;justify-content:center;gap:16px;width:154px;flex:none}
+.home-tile-content>.asset-slot,.home-tile-content>span{flex:none}
+.home-tile-content>span:last-child{white-space:nowrap}
+.home-policy-card h3{white-space:nowrap}

@@ -64,3 +64,12 @@
 .phase-booked .claim-step:nth-child(2) .claim-connector{top:26px;height:79px}
 .phase-booked .claim-step:nth-child(3) .claim-connector{top:24px;height:34px}
 @media(max-width:374px){.claim-timeline.phase-booked{height:auto;min-height:376px}}
+
+/* Done 1 из Figma: логический слот 24×24, SVG 72×72 содержит поля тени.
+   Используется сглаженный вариант этого же компонента (78a54.svg). */
+.claim-step.complete{grid-template-columns:24px minmax(0,1fr)}
+.claim-step:not(.complete){grid-template-columns:20px minmax(0,1fr)}
+.claim-step:not(.complete) .claim-step-icon{width:20px}
+.claim-step.complete .claim-step-icon{width:24px}
+.claim-done-icon{width:24px;height:24px;position:relative;flex-shrink:0;align-self:flex-start}
+.claim-done-icon>img{display:block;position:absolute;left:-24px;top:-16px;max-width:none;transform:none;image-rendering:auto}

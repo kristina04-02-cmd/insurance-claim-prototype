@@ -32,3 +32,10 @@
 [data-screen=schemeRest] main>.euro-intro,[data-screen=schemeRest] main>.scheme-legend{flex:none}
 [data-screen=schemeRest] .scheme-board{flex:0 1 auto;min-height:0}
 [data-screen=schemeRest] .scheme-world{height:100%!important}
+
+/* Figma 578:8664 — отдельный внутренний слой синего маркера. */
+.scheme-pin-center{position:absolute;left:8px;top:7.52px;pointer-events:none;user-select:none}
+/* Границы карты и положение кнопок остаются как в макете. */
+/* В ассете кольца уже есть две ручки: кнопки только задают область нажатия. */
+.rotation-knob{width:24px;height:24px;background:transparent;border:0}
+.rotation-knob.left{left:6.81818%}.rotation-knob.right{left:93.18182%}
