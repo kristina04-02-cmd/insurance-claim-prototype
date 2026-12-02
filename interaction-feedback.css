@@ -1,0 +1,58 @@
+/* Visual-only input feedback for moderated prototype sessions. */
+#interaction-feedback-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  overflow: hidden;
+  pointer-events: none !important;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#interaction-feedback-layer * { pointer-events: none !important; }
+.interaction-feedback-point {
+  --feedback-color: #e83285;
+  position: absolute;
+  width: 38px;
+  height: 38px;
+  box-sizing: border-box;
+  border: 2px solid var(--feedback-color);
+  border-radius: 50%;
+  background: rgb(232 50 133 / 17%);
+  box-shadow: 0 0 0 2px rgb(255 255 255 / 90%);
+  transform: translate(-50%, -50%);
+  opacity: 1;
+  will-change: transform, opacity;
+}
+.interaction-feedback-point::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--feedback-color);
+}
+.interaction-feedback-point.is-released {
+  animation: interaction-feedback-release 1050ms ease-out both;
+}
+@keyframes interaction-feedback-release {
+  0%, 25% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.65); }
+}
+@media (pointer: coarse) {
+  .interaction-feedback-point { width: 44px; height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .interaction-feedback-point.is-released {
+    animation: interaction-feedback-still 1050ms linear both;
+  }
+  @keyframes interaction-feedback-still {
+    0%, 75% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+}
+@media print {
+  #interaction-feedback-layer { display: none !important; }
+}
