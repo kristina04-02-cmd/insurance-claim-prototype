@@ -29,7 +29,7 @@
     const timer = window.setTimeout(() => {
       point.remove();
       timers.delete(timer);
-    }, 1150);
+    }, 360);
     timers.add(timer);
   }
 

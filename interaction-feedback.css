@@ -12,13 +12,13 @@
 .interaction-feedback-point {
   --feedback-color: #e83285;
   position: absolute;
-  width: 38px;
-  height: 38px;
+  width: 22px;
+  height: 22px;
   box-sizing: border-box;
-  border: 2px solid var(--feedback-color);
+  border: 1.5px solid var(--feedback-color);
   border-radius: 50%;
   background: rgb(232 50 133 / 17%);
-  box-shadow: 0 0 0 2px rgb(255 255 255 / 90%);
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 90%);
   transform: translate(-50%, -50%);
   opacity: 1;
   will-change: transform, opacity;
@@ -28,28 +28,28 @@
   position: absolute;
   left: 50%;
   top: 50%;
-  width: 7px;
-  height: 7px;
+  width: 4px;
+  height: 4px;
   border-radius: 50%;
   transform: translate(-50%, -50%);
   background: var(--feedback-color);
 }
 .interaction-feedback-point.is-released {
-  animation: interaction-feedback-release 1050ms ease-out both;
+  animation: interaction-feedback-release 300ms ease-out both;
 }
 @keyframes interaction-feedback-release {
-  0%, 25% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
-  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.65); }
+  0% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.3); }
 }
 @media (pointer: coarse) {
-  .interaction-feedback-point { width: 44px; height: 44px; }
+  .interaction-feedback-point { width: 26px; height: 26px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .interaction-feedback-point.is-released {
-    animation: interaction-feedback-still 1050ms linear both;
+    animation: interaction-feedback-still 300ms linear both;
   }
   @keyframes interaction-feedback-still {
-    0%, 75% { opacity: 1; }
+    0% { opacity: 1; }
     100% { opacity: 0; }
   }
 }
